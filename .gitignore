@@ -1,0 +1,66 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+.report/
+
+# Node.js
+# Attention: VSCode currently has bad support for the "useWorkspaceRoot" setting. This might cause some of these files to be ignored, even if they're not in the root directory. To fix this, you might need to manually add them to your .gitignore file.
+node_modules
+/node_modules
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.info
+
+# Build results
+build
+dist
+
+# Dependencies
+# NOTE: if using a custom npm cache path (e.g. from an env var) please add it here
+# https://docs.npmjs.com/cli/v9/using-npm/cli-commands/npm-cache
+.npm/
+
+# Environments
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.staging.local
+
+# IDEs and other tools
+.vscode
+.idea
+.DS_Store
+
+# OSX Finder
+.DS_Store
+
+# Vite
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# npm package manager
+package-lock.json
+
+# Yarn package manager
+yarn.lock
+
+# PNPM package manager
+pnpm-lock.yaml
+
+# Outlines
+*.bak
+
+# Other
+.pnpm-store
